@@ -342,3 +342,9 @@ section { padding:clamp(3.2rem,7vw,6rem) 0; }
 .band .formats { margin-top:1rem; }
 .band .meta a { color:var(--ink); }
 .qhero .lead + .lead { margin-top:.8rem; }
+.aud .kicker { margin:0; color:var(--red); font-size:.74rem; }
+.aud .take { margin-top:.2rem; }
+.aud .take li { font-size:1rem; line-height:1.45; color:var(--ink-2); }
+.aud .take b { color:var(--ink); font-weight:600; }
+.also { margin-top:1.4rem; font-family:var(--sans); font-size:.92rem; color:var(--ink-2); }
+.also a { display:inline-block; padding:.5rem 0; font-weight:600; color:var(--ink); }

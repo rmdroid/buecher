@@ -30,6 +30,29 @@
     reveals.forEach((r) => r.classList.add('is-in'));
   }
 
+  const baustein = document.getElementById('k-baustein');
+  const anfrage = document.getElementById('anfrage');
+  if (baustein && anfrage) {
+    const pick = (params) => {
+      const v = params.get('baustein');
+      const o = v ? [...baustein.options].find((x) => x.dataset.key === v) : null;
+      if (o) baustein.value = o.value;
+      return Boolean(o);
+    };
+    if (pick(new URLSearchParams(location.search)) && location.hash === '#anfrage') window.addEventListener('load', () => anfrage.scrollIntoView({ behavior: 'instant' }));
+    document.addEventListener('click', (ev) => {
+      const a = ev.target.closest('a[href*="baustein="]');
+      if (!a || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.button !== 0) return;
+      const url = new URL(a.href, location.href);
+      if (url.origin !== location.origin || url.pathname !== location.pathname) return;
+      ev.preventDefault();
+      pick(url.searchParams);
+      history.replaceState(null, '', url.search + '#anfrage');
+      anfrage.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+      baustein.focus({ preventScroll: true });
+    });
+  }
+
   const builders = {
     'ki-kluft-updates': (d) => {
       const name = d.name || d.email;
@@ -39,7 +62,7 @@
       const name = d.name || d.email;
       return { name, email: d.email, message: 'Verwaltungs-Praxis-Updates\nName: ' + name + '\nE-Mail: ' + d.email + '\nQuelle: Verwaltung Landingpage\nSeite: ' + location.href, source: 'verwaltung-landingpage-updates', page: location.href, interest: 'Verwaltungs-Praxis-Updates' };
     },
-    'verwaltung-kurs': (d) => ({ name: d.name, email: d.email, organisation: d.organisation, request_type: d.typ, detail: d.detail, message: 'Kursanfrage Verwaltung / Bildungsträger\nAnsprechperson: ' + d.name + '\nOrganisation: ' + d.organisation + '\nAnfrageart: ' + d.typ + '\nTeilnehmerzahl oder Region: ' + d.detail + '\nE-Mail: ' + d.email + '\nSeite: ' + location.href, source: 'verwaltung-kursanfrage', page: location.href, interest: 'Kursanfrage Verwaltung / Bildungsträger' }),
+    'verwaltung-kurs': (d) => ({ name: d.name, email: d.email, organisation: d.organisation, request_type: d.typ, detail: d.detail, baustein: d.baustein, message: 'Kursanfrage Verwaltung / Bildungsträger\nAnsprechperson: ' + d.name + '\nOrganisation: ' + d.organisation + '\nAnfrageart: ' + d.typ + '\nBaustein: ' + (d.baustein || '-') + '\nTeilnehmerzahl oder Region: ' + d.detail + '\nE-Mail: ' + d.email + '\nSeite: ' + location.href, source: 'verwaltung-kursanfrage', page: location.href, interest: 'Kursanfrage Verwaltung / Bildungsträger' }),
     'verwaltung-lizenz': (d) => ({ name: d.name, email: d.email, organisation: d.organisation, seats: d.seats, message: 'Volumen-Lizenz-Anfrage zum Interaktiven Leitfaden\nName: ' + d.name + '\nOrganisation: ' + d.organisation + '\nE-Mail: ' + d.email + '\nGeschätzte Anzahl: ' + d.seats + '\nSeite: ' + location.href, source: 'verwaltung-volume-license', page: location.href, interest: 'Volumen-Lizenzen zum Interaktiven Leitfaden' })
   };
 

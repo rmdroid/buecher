@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>KI in der Verwaltung · Fortbildung für Behörden und Bildungsträger · Robert Meyer</title>
-  <meta name="description" content="Ganztagesfortbildung, zwei Fachbücher und ein interaktiver Leitfaden für den sicheren und verantwortlichen KI-Einsatz in Verwaltungen, Behörden und Bildungsträgern. KI-Kompetenz nach Art. 4 EU AI Act.">
+  <meta name="description" content="Paket für Behörden: Ganztagesfortbildung mit Teilnahmebescheinigung, Strategieplan für die KI-Dienstanweisung, zwei Fachbücher und ein interaktiver Leitfaden für den sicheren und verantwortlichen KI-Einsatz in Verwaltungen, Behörden und Bildungsträgern. KI-Kompetenz nach Art. 4 EU AI Act.">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://ki-fachbuecher.de/verwaltung/">
   <meta property="og:type" content="website">
@@ -22,12 +22,25 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Course",
-    "name": "KI in der Verwaltung",
-    "description": "Ganztagesfortbildung zu Grundlagen, Datenschutz, EU AI Act und sicherer KI-Anwendung für Beschäftigte in Verwaltungen und Behörden.",
-    "inLanguage": "de",
-    "provider": { "@type": "Person", "name": "Robert Meyer", "url": "https://ki-fachbuecher.de/" },
-    "url": "https://ki-fachbuecher.de/verwaltung/"
+    "@graph": [
+      {
+        "@type": "Course",
+        "name": "KI in der Verwaltung",
+        "description": "Ganztagesfortbildung zu Grundlagen, Datenschutz, EU AI Act und sicherer KI-Anwendung für Beschäftigte in Verwaltungen und Behörden, mit Teilnahmebescheinigung.",
+        "inLanguage": "de",
+        "provider": { "@type": "Person", "@id": "https://ki-fachbuecher.de/#robert-meyer", "name": "Robert Meyer", "url": "https://ki-fachbuecher.de/" },
+        "url": "https://ki-fachbuecher.de/verwaltung/"
+      },
+      {
+        "@type": "Service",
+        "name": "Strategieplan für eine tragfähige KI-Dienstanweisung",
+        "description": "Fünfstündiger Termin für die Behördenleitung: ein Strategieplan für eine KI-Dienstanweisung, die aktuell bleibt und im Alltag entlastet, mit den Schritten zur Umsetzung.",
+        "provider": { "@id": "https://ki-fachbuecher.de/#robert-meyer" },
+        "audience": { "@type": "Audience", "audienceType": "Behördenleitung, Führungskräfte, Datenschutz und Personalvertretung" },
+        "areaServed": { "@type": "Country", "name": "Deutschland" },
+        "url": "https://ki-fachbuecher.de/verwaltung/#paket"
+      }
+    ]
   }
   </script>
 </head>
@@ -36,10 +49,11 @@
 
   <header class="site-head">
     <div class="wrap head-inner">
-      <a class="brand" href="../" aria-label="Robert Meyer, zur Startseite">Robert Meyer<span>.</span></a>
+      <a class="brand has-logo" href="../" aria-label="Robert Meyer, zur Startseite"><img src="../img/logo.svg" width="30" height="30" alt="">Robert Meyer<span>.</span></a>
       <div class="head-end">
       <nav class="head-nav" aria-label="Seitennavigation">
         <ul>
+          <li class="hide-sm"><a href="#paket">Paket</a></li>
           <li class="hide-sm"><a href="#curriculum">Inhalte</a></li>
           <li class="hide-sm"><a href="#formate">Formate</a></li>
           <li class="hide-sm"><a href="#buecher">Bücher</a></li>
@@ -56,10 +70,11 @@
   <div class="menu" id="menu" hidden>
     <nav aria-label="Menü">
       <ol>
-        <li><a href="#curriculum"><span class="mn">01</span>Inhalte</a></li>
-        <li><a href="#formate"><span class="mn">02</span>Formate</a></li>
-        <li><a href="#buecher"><span class="mn">03</span>Die Bücher</a></li>
-        <li><a href="#leitfaden"><span class="mn">04</span>Interaktiver Leitfaden</a></li>
+        <li><a href="#paket"><span class="mn">01</span>Das Paket für Behörden</a></li>
+        <li><a href="#curriculum"><span class="mn">02</span>Inhalte</a></li>
+        <li><a href="#formate"><span class="mn">03</span>Formate</a></li>
+        <li><a href="#buecher"><span class="mn">04</span>Die Bücher</a></li>
+        <li><a href="#leitfaden"><span class="mn">05</span>Interaktiver Leitfaden</a></li>
         <li><a href="#anfrage"><span class="mn">@</span>Fortbildung anfragen</a></li>
         <li><a href="../"><span class="mn">←</span>Alle Bücher</a></li>
       </ol>
@@ -83,6 +98,7 @@
           </ul>
           <div class="actions">
             <a class="btn" href="#anfrage">Fortbildung anfragen <span aria-hidden="true">↓</span></a>
+            <a class="btn-line" href="#paket">Das Paket für Behörden</a>
             <a class="btn-line" href="#buecher">Die Fachbücher</a>
           </div>
         </div>
@@ -90,6 +106,48 @@
           <img src="../img/covers/ki-in-der-verwaltung-640.webp" width="640" height="960" fetchpriority="high" alt="Buchcover „KI in der Verwaltung“">
           <img class="p-cover" src="../img/covers/duerfen-wir-das-640.webp" width="640" height="1023" alt="Buchcover „Dürfen wir das?“">
         </div>
+      </div>
+    </section>
+
+    <section class="sec sec-tint" id="paket" aria-labelledby="paket-title">
+      <div class="wrap">
+        <p class="label">Das Paket für Behörden</p>
+        <h2 id="paket-title">KI-Kompetenz für die Beschäftigten. Ein tragfähiger Plan für die Leitung.</h2>
+        <p class="intro">Zwei Bausteine, einzeln oder zusammen buchbar. Zu jedem gehört ein Fachbuch für jede teilnehmende Person.</p>
+        <ul class="cards two pkg">
+          <li>
+            <span class="k">Baustein 1 · Für Beschäftigte</span>
+            <h3>Fortbildung KI-Kompetenz nach Art. 4 EU AI Act</h3>
+            <p>Grundlagen, Datenschutz, EU AI Act und sichere Anwendung an einem Arbeitstag.</p>
+            <ul class="pkg-list">
+              <li><b>Dauer:</b> Ganztag, 9 bis 16 Uhr, vor Ort oder drei Remote-Einheiten zu je zwei Stunden</li>
+              <li><b>Teilnehmende:</b> bis 25</li>
+              <li><b>Buch:</b> „KI in der Verwaltung“ als Begleitbuch für jede Person</li>
+              <li><b>Bescheinigung:</b> Teilnahmebescheinigung für jede Person, zur Dokumentation Ihrer Maßnahmen nach Art. 4 EU AI Act</li>
+            </ul>
+            <a class="btn btn-small" href="?baustein=fortbildung#anfrage">Fortbildung anfragen</a>
+          </li>
+          <li>
+            <span class="k">Baustein 2 · Für die Leitung</span>
+            <h3>Strategieplan für eine tragfähige KI-Dienstanweisung</h3>
+            <p>Viele KI-Dienstanweisungen sind bei Herausgabe schon veraltet. Manche Aufgaben werden nach Dienstanweisung mit KI aufwendiger als ohne.</p>
+            <ul class="pkg-list">
+              <li><b>Dauer:</b> 5 Stunden</li>
+              <li><b>Für:</b> Behördenleitung, Führungskräfte, Datenschutz und Personalvertretung</li>
+              <li><b>Buch:</b> „Dürfen wir das?“ für jede Person</li>
+              <li><b>Ergebnis:</b> ein Strategieplan für eine Dienstanweisung, die aktuell bleibt und im Alltag tatsächlich entlastet, mit den Schritten zur Umsetzung</li>
+            </ul>
+            <a class="btn btn-small" href="?baustein=leitung#anfrage">Strategieplan anfragen</a>
+          </li>
+        </ul>
+        <p class="pkg-extra">Optional: Lizenzen für den <a href="#leitfaden">interaktiven Leitfaden</a>, damit das Wissen nach dem Kurstag geordnet im Browser verfügbar bleibt.</p>
+        <ol class="cards num pkg-steps">
+          <li><h3>Anfrage</h3><p>Über das Formular unten, mit Baustein, Teilnehmerzahl und Zeitraum.</p></li>
+          <li><h3>Kostenloses Vorgespräch</h3><p>30 Minuten, um Ziel, Teilnehmende und Rahmen zu klären.</p></li>
+          <li><h3>Angebot</h3><p>Sie erhalten innerhalb von 48 Stunden ein konkretes Angebot.</p></li>
+        </ol>
+        <p class="pkg-ref">Erfahrung aus Fortbildungen und Projekten mit Behörden und Unternehmen in Hessen und Rheinland-Pfalz.</p>
+        <div class="actions pkg-actions"><a class="btn" href="?baustein=beides#anfrage">Beide Bausteine anfragen</a></div>
       </div>
     </section>
 
@@ -132,7 +190,7 @@
         <h2 id="formate-title" class="reveal">So passt die Fortbildung in Ihre Planung.</h2>
         <p class="intro reveal">Je nach Zeitfenster und Teilnehmerzahl kompakt vor Ort oder in mehreren Remote-Einheiten.</p>
         <ul class="cards two">
-          <li class="reveal"><span class="k" style="color:#c9c2b4">Format 1</span><h3>Vor Ort</h3><p>Ganztag mit rund sechs Stunden Netto-Lernzeit, für bis zu 20 Teilnehmende, mit Begleitbuch für jede Person.</p></li>
+          <li class="reveal"><span class="k" style="color:#c9c2b4">Format 1</span><h3>Vor Ort</h3><p>Ganztag mit rund sechs Stunden Netto-Lernzeit, für bis zu 25 Teilnehmende, mit Begleitbuch für jede Person.</p></li>
           <li class="reveal"><span class="k" style="color:#c9c2b4">Format 2</span><h3>Remote</h3><p>Drei Einheiten zu je zwei Stunden, für bis zu 25 Teilnehmende, mit digitalem Zugang zum Begleitmaterial.</p></li>
           <li class="reveal"><span class="k" style="color:#c9c2b4">Für Behörden</span><h3>Verwaltungen und öffentliche Stellen</h3><p>Als Inhouse-Fortbildung für Beschäftigte, Führungskräfte und interne Multiplikatoren.</p></li>
           <li class="reveal"><span class="k" style="color:#c9c2b4">Für Bildungsträger</span><h3>Volkshochschulen und Weiterbildung</h3><p>Als erprobtes Kursformat mit Curriculum, Begleitmaterial und digitalen Bausteinen für das eigene Programm.</p></li>
@@ -216,7 +274,16 @@
                   <option value="Anderer Bildungsträger">Anderer Bildungsträger</option>
                 </select>
               </div>
-              <div class="field"><label for="k-detail">Teilnehmerzahl oder Region <span class="opt">(optional)</span></label><input id="k-detail" name="detail" type="text"></div>
+              <div class="field"><label for="k-baustein">Gewünschter Baustein</label>
+                <select id="k-baustein" name="baustein">
+                  <option data-key="offen">Noch offen</option>
+                  <option data-key="fortbildung">Fortbildung für Beschäftigte</option>
+                  <option data-key="leitung">Strategieplan KI-Dienstanweisung (Leitung)</option>
+                  <option data-key="beides">Beide Bausteine</option>
+                  <option data-key="kurs">Kursformat für Bildungsträger</option>
+                </select>
+              </div>
+              <div class="field full"><label for="k-detail">Teilnehmerzahl oder Region <span class="opt">(optional)</span></label><input id="k-detail" name="detail" type="text"></div>
             </div>
             <p class="consent">Ihre Angaben werden nur zur Bearbeitung der Anfrage verwendet. Details in der <a href="../datenschutz.html">Datenschutzerklärung</a>.</p>
             <div class="form-actions"><button class="btn" type="submit">Anfrage senden</button></div>
