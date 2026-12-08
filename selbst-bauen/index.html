@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KI-Automatisierung selbst bauen mit Claude Code, Skills und n8n · Bücher und Praxis-Workshop · Robert Meyer</title>
+<meta name="description" content="Bücher und Praxis-Workshop von Robert Meyer für alle, die Automatisierung mit Claude Code, Skills und n8n selbst in die Hand nehmen wollen. Auch als KI-Fachschulung.">
+<meta name="author" content="Robert Meyer">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://ki-fachbuecher.de/selbst-bauen/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="KI-Automatisierung selbst bauen mit Claude Code, Skills und n8n · Bücher und Praxis-Workshop · Robert Meyer">
+<meta property="og:description" content="Bücher und Praxis-Workshop von Robert Meyer für alle, die Automatisierung mit Claude Code, Skills und n8n selbst in die Hand nehmen wollen. Auch als KI-Fachschulung.">
+<meta property="og:image" content="https://ki-fachbuecher.de/img/kifb-og.jpg">
+<meta property="og:url" content="https://ki-fachbuecher.de/selbst-bauen/">
+<meta property="og:site_name" content="Robert Meyer · KI-Fachbücher">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4efe6">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="alternate" type="text/plain" href="../llms.txt" title="Zusammenfassung für KI-Assistenten">
+<link rel="preload" href="../fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/ibm-plex-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/kifb.css?v=1796763670">
+<script defer src="https://cv.rm-on.de/script.js" data-website-id="c3560049-b6a3-408b-bb7c-73e51c8b8df7" data-domains="ki-fachbuecher.de"></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://ki-fachbuecher.de/selbst-bauen/#seite",
+   "url": "https://ki-fachbuecher.de/selbst-bauen/",
+   "name": "Selbst bauen statt Folien sammeln.",
+   "description": "Bücher und Praxis-Workshop von Robert Meyer für alle, die Automatisierung mit Claude Code, Skills und n8n selbst in die Hand nehmen wollen. Auch als KI-Fachschulung.",
+   "inLanguage": "de",
+   "isPartOf": {
+    "@id": "https://ki-fachbuecher.de/#website"
+   },
+   "about": {
+    "@id": "https://ki-fachbuecher.de/#robert-meyer"
+   },
+   "mentions": [
+    {
+     "@id": "https://ki-fachbuecher.de/buecher/code-nicht-powerpoints/#buch"
+    },
+    {
+     "@id": "https://ki-fachbuecher.de/buecher/skills-workflows/#buch"
+    },
+    {
+     "@id": "https://ki-fachbuecher.de/buecher/skills-die-geld-verdienen/#buch"
+    },
+    {
+     "@id": "https://ki-fachbuecher.de/#angebot-workshop"
+    },
+    {
+     "@id": "https://ki-fachbuecher.de/#angebot-schulung"
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "KI-Fachbücher",
+     "item": "https://ki-fachbuecher.de/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Selbst bauen",
+     "item": "https://ki-fachbuecher.de/selbst-bauen/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="../"><img src="../img/logo.svg" width="30" height="30" alt=""><span>Robert Meyer<i>.</i></span></a>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="../#einstieg">Bücher</a>
+      <a href="../#fragen">Die fünf Fragen</a>
+      <a href="../#zusammenarbeit">Zusammenarbeit</a>
+      <a class="nav-mid" href="../#stimmen">Stimmen</a>
+      <a href="../#leseproben">Leseproben</a>
+      <a href="../#autor">Über mich</a>
+      <a class="btn btn-red" href="../#kontakt">Kontakt</a>
+    </nav>
+    <button class="menu-btn" type="button" id="menuOpen" aria-haspopup="dialog" aria-controls="menu" aria-label="Menü öffnen"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<dialog class="menu" id="menu" aria-label="Inhaltsverzeichnis">
+  <div class="menu-sheet">
+    <div class="menu-head"><span>Manuskript · Inhalt</span><button class="menu-close" type="button" id="menuClose" aria-label="Menü schließen"><span></span><span></span></button></div>
+    <nav aria-label="Mobile Navigation">
+      <ol class="menu-toc">
+        <li><a href="../#einstieg"><span class="t">Bücher</span><span class="p">15 Titel</span></a></li>
+        <li><a href="../#fragen"><span class="t">Die fünf Fragen</span><span class="p">I–V</span></a>
+          <ol class="menu-sub">
+            <li><a href="../fragen/eu-ai-act-und-datenschutz/"><i>I</i><span>Dürfen wir das?</span></a></li>
+            <li><a href="../fragen/was-kann-ki/"><i>II</i><span>Was kann KI wirklich?</span></a></li>
+            <li><a href="../fragen/ki-selbst-bauen/"><i>III</i><span>Wie baue ich das selbst?</span></a></li>
+            <li><a href="../fragen/ki-einfuehrung-organisation/"><i>IV</i><span>Wie kommt es in die Organisation?</span></a></li>
+            <li><a href="../fragen/ki-und-gesellschaft/"><i>V</i><span>Was macht das mit uns?</span></a></li>
+          </ol>
+        </li>
+        <li><a href="../#zusammenarbeit"><span class="t">Mit dem Autor arbeiten</span><span class="p">5 Formate</span></a></li>
+        <li><a href="../#stimmen"><span class="t">Stimmen</span><span class="p">4</span></a></li>
+        <li><a href="../#leseproben"><span class="t">Leseproben</span><span class="p">6</span></a></li>
+        <li><a href="../#autor"><span class="t">Über mich</span><span class="p">R. M.</span></a></li>
+      </ol>
+    </nav>
+    <a class="btn btn-red menu-cta" href="../#kontakt">Kontakt aufnehmen</a>
+    <p class="menu-legal"><a href="../impressum.html">Impressum</a><a href="../datenschutz.html">Datenschutz</a><a href="../barrierefreiheit.html">Barrierefreiheit</a></p>
+  </div>
+</dialog>
+<main id="inhalt">
+<section class="qhero">
+  <div class="wrap">
+    <div>
+      <p class="crumb" style="padding:0 0 1.2rem"><a href="../">Bücher</a> › <b>Selbst bauen</b></p>
+      <p class="kicker">Für Mittelstand, IT und Selbstständige</p>
+      <h1>Selbst bauen statt Folien sammeln.</h1>
+      <p class="lead">Ich habe einmal ein Strategiegutachten mit 347 Folien geöffnet und nach fünf Minuten gewusst: Davon wird nichts umgesetzt. Seitdem baue ich lieber.</p><p class="lead">Diese Bücher zeigen, wie Sie mit Claude Code, Skills und n8n eigene Abläufe automatisieren, ohne Informatik studiert zu haben. Im Praxis-Workshop bauen wir das gemeinsam an einem Ablauf aus Ihrem Alltag.</p>
+      <div class="cta-row"><a class="btn btn-red" href="../?anliegen=workshop&amp;bezug=Praxis-Workshop%20%28Seite%20Selbst%20bauen%29#kontakt" data-umami-event="anfrage" data-umami-event-anliegen="workshop">Praxis-Workshop anfragen</a><a class="btn" href="#buecher">Die Bücher</a></div>
+    </div>
+    <picture><source media="(max-width: 760px)" srcset="../img/kifb-kap3-folien-mobil.webp"><img src="../img/kifb-kap3-folien.webp" alt=""></picture>
+  </div>
+</section>
+
+<section class="band alt" id="buecher">
+  <div class="wrap">
+    <p class="kicker">Zum Lesen</p>
+    <h2>Die passenden Bücher</h2>
+    <div class="deeper three">
+      <article>
+        <a href="../buecher/code-nicht-powerpoints/" tabindex="-1" aria-hidden="true"><img src="../img/covers/code-nicht-powerpoints-320.webp" width="320" height="480" alt="" loading="lazy"></a>
+        <div><h3><a href="../buecher/code-nicht-powerpoints/">Code, nicht PowerPoints</a></h3><p>Wie Sie Automatisierung selbst in die Hand nehmen, statt auf das nächste Gutachten zu warten.</p><div class="acts"><a class="textlink" href="../buecher/code-nicht-powerpoints/">Zum Buch →</a><a class="textlink" href="https://amzn.eu/d/01jmSgmq" target="_blank" rel="noopener" data-umami-event="amazon" data-umami-event-buch="code-nicht-powerpoints">Bei Amazon<span class="sr-only"> (neuer Tab)</span> ↗</a></div></div>
+      </article>
+      <article>
+        <a href="../buecher/skills-workflows/" tabindex="-1" aria-hidden="true"><img src="../img/covers/skills-workflows-320.webp" width="320" height="480" alt="" loading="lazy"></a>
+        <div><h3><a href="../buecher/skills-workflows/">Skills &gt; Workflows</a></h3><p>Wie Claude Code und MCP klassische Automations-Strecken ablösen. Mit dem Tag, an dem ein 47-Node-Workflow zum dritten Mal abstürzte.</p><div class="acts"><a class="textlink" href="../buecher/skills-workflows/">Zum Buch →</a><a class="textlink" href="https://amzn.eu/d/025EjdMx" target="_blank" rel="noopener" data-umami-event="amazon" data-umami-event-buch="skills-workflows">Bei Amazon<span class="sr-only"> (neuer Tab)</span> ↗</a></div></div>
+      </article>
+      <article>
+        <a href="../buecher/skills-die-geld-verdienen/" tabindex="-1" aria-hidden="true"><img src="../img/covers/skills-die-geld-verdienen-320.webp" width="320" height="480" alt="" loading="lazy"></a>
+        <div><h3><a href="../buecher/skills-die-geld-verdienen/">Skills, die Geld verdienen</a></h3><p>Welche Workflows einen KI-Skill verdienen. Bauen, testen, im Mandat einsetzen.</p><div class="acts"><a class="textlink" href="../buecher/skills-die-geld-verdienen/">Zum Buch →</a><a class="textlink" href="https://www.amazon.de/dp/B0HJB22SB3" target="_blank" rel="noopener" data-umami-event="amazon" data-umami-event-buch="skills-die-geld-verdienen">Bei Amazon<span class="sr-only"> (neuer Tab)</span> ↗</a></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <p class="kicker">Mit dem Autor arbeiten</p>
+    <h2>Zum Umsetzen</h2>
+    <div class="formats">
+      <article class="fmt">
+        <h3>Praxis-Workshop</h3>
+        <p>Claude Code, Skills und n8n, gebaut an einem Ablauf aus Ihrem Alltag.</p>
+        <dl><div><dt>Für</dt><dd>Geschäftsführung, IT und Fachbereiche im Mittelstand, Selbstständige</dd></div><div><dt>Dauer</dt><dd>1 Tag</dd></div><div><dt>Ergebnis</dt><dd>Ein lauffähiger Prototyp für einen eigenen Ablauf</dd></div><div><dt>Preis</dt><dd>Festpreis auf Anfrage</dd></div></dl>
+        <div class="acts"><a class="btn btn-red" href="../?anliegen=workshop&amp;bezug=Praxis-Workshop#kontakt" data-umami-event="anfrage" data-umami-event-anliegen="workshop">Anfragen<span class="sr-only">: Praxis-Workshop</span></a></div>
+      </article>
+      <article class="fmt"><span class="tag">Buch inklusive</span>
+        <h3>KI-Fachschulung</h3>
+        <p>Schulungen zu einem fachspezifischen KI-Thema, zugeschnitten auf Ihre Organisation, etwa KI-Einsatz in der Verwaltung oder Automatisierung mit Claude Code. Alle Teilnehmenden erhalten vorab kostenlos das passende Fachbuch, zum Beispiel „Dürfen wir das?“ oder „Code, nicht PowerPoints“. Vorher lesen ist nicht nötig: Das Buch begleitet die Schulung und bleibt danach als Nachschlagewerk am Arbeitsplatz.</p>
+        <dl><div><dt>Für</dt><dd>Teams in Behörden, Unternehmen und bei Bildungsträgern</dd></div><div><dt>Dauer</dt><dd>Nach Absprache</dd></div><div><dt>Ergebnis</dt><dd>Ihr Team wendet die Methode des Buchs auf eigene Fälle an und hat das Buch als Begleit- und Nachschlagewerk</dd></div><div><dt>Preis</dt><dd>Festpreis auf Anfrage</dd></div></dl>
+        <div class="acts"><a class="btn btn-red" href="../?anliegen=schulung&amp;bezug=KI-Fachschulung#kontakt" data-umami-event="anfrage" data-umami-event-anliegen="schulung">Anfragen<span class="sr-only">: KI-Fachschulung</span></a></div>
+      </article>
+    </div>
+    <p class="meta">Alle Formate: <a href="../#zusammenarbeit">Mit dem Autor arbeiten</a></p>
+  </div>
+</section>
+
+<section class="band dark">
+  <div class="wrap">
+    <p class="kicker" style="color:#e9a59f">Wissenschaft und Praxis</p>
+    <h2>Fundiert und praktisch umgesetzt</h2>
+    <p>Mitautor im wissenschaftlichen Sammelband <cite>Applied Artificial Intelligence in Management and Industry</cite> (Kohlhammer, Hrsg. Prof. Dr. Günther Hofbauer), mit einem Beitrag zu Agentic AI.</p>
+    <div class="cta-row"><a class="btn btn-red" href="../?anliegen=workshop&amp;bezug=Seite%20Selbst%20bauen#kontakt" data-umami-event="anfrage" data-umami-event-anliegen="workshop">Anfrage senden</a><a class="btn btn-light" href="../#wissenschaft">Zum Sammelband</a></div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <b>Robert Meyer · KI-Fachbücher</b>
+      <p>© 2026 Robert Meyer · Diese Website setzt keine Cookies.</p>
+      <ul>
+        <li><a href="../impressum.html">Impressum</a></li>
+        <li><a href="../datenschutz.html">Datenschutz</a></li>
+        <li><a href="../barrierefreiheit.html">Barrierefreiheit</a></li>
+      </ul>
+    </div>
+    <div>
+      <b>Die fünf Fragen</b>
+      <ul>
+        <li><a href="../fragen/eu-ai-act-und-datenschutz/">I. Dürfen wir das?</a></li>
+        <li><a href="../fragen/was-kann-ki/">II. Was kann KI wirklich?</a></li>
+        <li><a href="../fragen/ki-selbst-bauen/">III. Wie baue ich das selbst?</a></li>
+        <li><a href="../fragen/ki-einfuehrung-organisation/">IV. Wie kommt es in die Organisation?</a></li>
+        <li><a href="../fragen/ki-und-gesellschaft/">V. Was macht das mit uns?</a></li>
+      </ul>
+    </div>
+    <div>
+      <b>Zusammenarbeit</b>
+      <ul>
+        <li><a href="../#zusammenarbeit">Mit dem Autor arbeiten</a></li>
+        <li><a href="../verwaltung/">Fortbildung KI in der Verwaltung</a></li>
+        <li><a href="../selbst-bauen/">Selbst bauen</a></li>
+        <li><a href="../organisation/">KI in die Organisation</a></li>
+        <li><a href="../#wissenschaft">Wissenschaft und Praxis</a></li>
+      </ul>
+    </div>
+    <div>
+      <b>Reihen bei Amazon</b>
+      <ul>
+        <li><a href="https://www.amazon.de/dp/B0GDY1DFR4?binding=paperback" target="_blank" rel="noopener" data-umami-event="amazon-reihe" data-umami-event-reihe="regulierung">Regulierung + Kontrolle<span class="sr-only"> (neuer Tab)</span> ↗</a></li>
+        <li><a href="https://www.amazon.de/dp/B0GDY392ZD?binding=paperback" target="_blank" rel="noopener" data-umami-event="amazon-reihe" data-umami-event-reihe="werkzeugkasten">KI-Werkzeugkasten<span class="sr-only"> (neuer Tab)</span> ↗</a></li>
+        <li><a href="https://www.amazon.de/dp/B0GDXX6BCK?binding=hardcover" target="_blank" rel="noopener" data-umami-event="amazon-reihe" data-umami-event-reihe="autonome-systeme">Autonome KI-Systeme<span class="sr-only"> (neuer Tab)</span> ↗</a></li>
+        <li><a href="https://www.amazon.de/dp/B0GDY3BLCZ?binding=kindle_edition" target="_blank" rel="noopener" data-umami-event="amazon-reihe" data-umami-event-reihe="transformation">KI-Transformation<span class="sr-only"> (neuer Tab)</span> ↗</a></li>
+        <li><a href="https://www.amazon.de/dp/B0GDY3VS2W?binding=kindle_edition" target="_blank" rel="noopener" data-umami-event="amazon-reihe" data-umami-event-reihe="gesellschaft">KI + Gesellschaft<span class="sr-only"> (neuer Tab)</span> ↗</a></li>
+        <li><a href="https://www.amazon.de/dp/B0GDY91PGK?binding=paperback" target="_blank" rel="noopener" data-umami-event="amazon-reihe" data-umami-event-reihe="kompetenz">Persönliche KI-Kompetenz<span class="sr-only"> (neuer Tab)</span> ↗</a></li>
+        <li><a href="https://www.amazon.de/dp/B0GDYBPB34?binding=kindle_edition" target="_blank" rel="noopener" data-umami-event="amazon-reihe" data-umami-event-reihe="finanzen">KI + Finanzen<span class="sr-only"> (neuer Tab)</span> ↗</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<div class="stick"><a class="btn" href="#buecher">Die Bücher</a><a class="btn btn-red" href="../?anliegen=workshop&amp;bezug=Seite%20Selbst%20bauen#kontakt" data-umami-event="anfrage" data-umami-event-anliegen="workshop">Anfragen</a></div>
+<script src="../assets/kifb.js?v=1796763670"></script>
+</body>
+</html>

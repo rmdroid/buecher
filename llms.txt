@@ -34,8 +34,23 @@ Die Bücher sind nach fünf Fragen aus der Praxis geordnet. Zu jeder Frage gibt 
   - [Leseprobe](https://ki-fachbuecher.de/leseproben/gott20.html)
 - [Die Intelligenz-Lüge](https://ki-fachbuecher.de/buecher/die-intelligenz-luege/): Was uns 100 Jahre Forschung verschwiegen haben und was KI jetzt über unser Bild von Intelligenz enthüllt.
 
-## Angebote
+## Mit dem Autor arbeiten
+
+- [KI-Fachschulung](https://ki-fachbuecher.de/#zusammenarbeit): Schulungen zu einem fachspezifischen KI-Thema, zugeschnitten auf Ihre Organisation, etwa KI-Einsatz in der Verwaltung oder Automatisierung mit Claude Code. Alle Teilnehmenden erhalten vorab kostenlos das passende Fachbuch, zum Beispiel „Dürfen wir das?“ oder „Code, nicht PowerPoints“. Vorher lesen ist nicht nötig: Das Buch begleitet die Schulung und bleibt danach als Nachschlagewerk am Arbeitsplatz. Für: Teams in Behörden, Unternehmen und bei Bildungsträgern.
+- [Fortbildung KI-Kompetenz (Art. 4 EU AI Act)](https://ki-fachbuecher.de/#zusammenarbeit): Grundlagen, Datenschutz, EU AI Act und sichere Anwendung an einem Arbeitstag. Für: Behörden, Unternehmen und Bildungsträger.
+- [Praxis-Workshop](https://ki-fachbuecher.de/#zusammenarbeit): Claude Code, Skills und n8n, gebaut an einem Ablauf aus Ihrem Alltag. Für: Geschäftsführung, IT und Fachbereiche im Mittelstand, Selbstständige.
+- [KI-Roadmap und Begleitung](https://ki-fachbuecher.de/#zusammenarbeit): Von der ersten Idee bis zum laufenden System. Für: Leitung und Führungskräfte in Unternehmen und Verwaltung.
+- [Vortrag / Keynote](https://ki-fachbuecher.de/#zusammenarbeit): Zu den fünf Fragen aus den Büchern, für Veranstaltungen, Führungskreise und Teams. Für: Veranstalter, Führungskreise und Teams.
+
+## Themenseiten
 - [Fortbildung KI in der Verwaltung](https://ki-fachbuecher.de/verwaltung/): Ganztagesfortbildung für Behörden und Bildungsträger (KI-Kompetenz nach Art. 4 EU AI Act)
+- [Selbst bauen](https://ki-fachbuecher.de/selbst-bauen/): Bücher und Praxis-Workshop von Robert Meyer für alle, die Automatisierung mit Claude Code, Skills und n8n selbst in die Hand nehmen wollen. Auch als KI-Fachschulung.
+- [KI in die Organisation](https://ki-fachbuecher.de/organisation/): Bücher und Beratung von Robert Meyer zur Einführung von KI in Unternehmen und Verwaltung: KI-Roadmap, Begleitung bis zum laufenden System, Change Management.
+
+## Wissenschaft
+- Beitrag zu Agentic AI im Sammelband „Applied Artificial Intelligence in Management and Industry. Shaping Innovation, Operations and Decision-Making“, Hrsg. Prof. Dr. Günther Hofbauer (Technische Hochschule Ingolstadt), W. Kohlhammer, Dezember 2026, ISBN 978-3-17-047809-1: https://www.amazon.de/dp/3170478095
+
+## Weitere Angebote
 - [KI-Governance Lernplattform](https://ai-act.rm-on.de)
 - [Beratung und Coaching](https://ai.rm-on.de)
 - [Kontakt](https://ki-fachbuecher.de/#kontakt)

@@ -7,16 +7,19 @@
       const name = d.name || d.email;
       const org = d.organisation || '-';
       const msg = d.message || '-';
+      const bezug = d.bezug || '-';
+      const quelle = d.quelle || '-';
       return {
         name,
         email: d.email,
         organisation: d.organisation,
         request_type: d.topic,
-        message: 'Kontaktanfrage KI-Fachbücher\nName: ' + name + '\nOrganisation: ' + org + '\nE-Mail: ' + d.email + '\nAnliegen: ' + d.topic + '\nNachricht: ' + msg + '\nQuelle: KI-Fachbücher Landingpage\nSeite: ' + page,
+        message: 'Kontaktanfrage KI-Fachbücher\nName: ' + name + '\nOrganisation: ' + org + '\nE-Mail: ' + d.email + '\nAnliegen: ' + d.topic + '\nBezug: ' + bezug + '\nAufmerksam geworden über: ' + quelle + '\nNachricht: ' + msg + '\nQuelle: KI-Fachbücher Landingpage\nSeite: ' + page,
         source: 'ki-fachbuecher-kontakt',
         page,
         interest: 'Kontaktanfrage KI-Fachbücher',
-        platform: d.topic + (d.message ? ' - ' + d.message : '')
+        platform: d.topic + (d.message ? ' - ' + d.message : ''),
+        referral: d.quelle || ''
       };
     },
     updates: (d) => {
@@ -77,12 +80,34 @@
     });
   }
 
-  document.querySelectorAll('[data-topic]').forEach((a) => {
-    a.addEventListener('click', () => {
-      const select = document.getElementById('k-topic');
-      if (select) select.value = a.dataset.topic;
+  const topic = document.getElementById('k-topic');
+  const bezugField = document.getElementById('k-bezug');
+  const kontakt = document.getElementById('kontakt');
+  const applyParams = (params) => {
+    const key = params.get('anliegen');
+    const opt = key ? [...topic.options].find((o) => o.dataset.key === key) : null;
+    if (opt) topic.value = opt.value;
+    if (bezugField && (key || params.has('bezug'))) bezugField.value = (params.get('bezug') || '').slice(0, 160);
+    return Boolean(opt);
+  };
+  if (topic && kontakt) {
+    const q = location.hash.indexOf('?');
+    const fromSearch = applyParams(new URLSearchParams(location.search)) && location.hash === '#kontakt';
+    const fromHash = q > -1 && applyParams(new URLSearchParams(location.hash.slice(q + 1)));
+    if (fromSearch || fromHash) window.addEventListener('load', () => kontakt.scrollIntoView({ behavior: 'instant' }));
+    document.addEventListener('click', (ev) => {
+      const a = ev.target.closest('a[href*="anliegen="]');
+      if (!a || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.button !== 0) return;
+      const url = new URL(a.href, location.href);
+      if (url.origin !== location.origin || url.pathname !== location.pathname) return;
+      ev.preventDefault();
+      applyParams(url.searchParams);
+      history.replaceState(null, '', url.search + '#kontakt');
+      const smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      kontakt.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto' });
+      topic.focus({ preventScroll: true });
     });
-  });
+  }
 
   document.querySelectorAll('form[data-form]').forEach((form) => {
     const status = form.querySelector('.status');
@@ -115,6 +140,7 @@
         const res = await fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(builders[form.dataset.form](data)), signal: ctrl.signal });
         if (!res.ok) throw new Error('request_failed');
         form.reset();
+        if (bezugField && form.contains(bezugField)) bezugField.value = '';
         fields.forEach((el) => el.removeAttribute('aria-invalid'));
         status.textContent = form.dataset.success;
         status.className = 'status ok';
