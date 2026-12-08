@@ -117,7 +117,7 @@
 @media (max-width: 760px) { .head-nav .hide-sm { display: none; } }
 .pkg > li { display:flex; flex-direction:column; gap:.2rem; background:var(--sheet); border:1px solid var(--line); border-top:3px solid var(--red); padding:1.4rem; }
 .pkg .k { color:var(--red); }
-.pkg-list { list-style:none; margin:.9rem 0 1.3rem; padding:0; font-family:var(--sans); font-size:.9rem; color:var(--ink-2); border-top:1px solid var(--line); }
+.pkg-list { list-style:none; margin:.9rem 0 1.3rem; padding:0; font-family:var(--sans); font-size:1rem; color:var(--ink); border-top:1px solid var(--line); }
 .pkg-list li { padding:.5rem 0; border-bottom:1px solid var(--line); line-height:1.45; }
 .pkg-list b { color:var(--ink); font-weight:600; }
 .pkg .btn { align-self:flex-start; margin-top:auto; }
